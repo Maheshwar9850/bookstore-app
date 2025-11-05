@@ -1,0 +1,58 @@
+[
+  {
+    "name": "The Silent Observer",
+    "price": 499,
+    "category": "Fiction",
+    "image": "https://example.com/images/book1.jpg",
+    "title": "A gripping novel of mystery and emotion"
+  },
+  {
+    "name": "Mastering JavaScript",
+    "price": 799,
+    "category": "Programming",
+    "image": "https://example.com/images/book2.jpg",
+    "title": "A complete guide to modern JavaScript"
+  },
+  {
+    "name": "Secrets of the Universe",
+    "price": 650,
+    "category": "Science",
+    "image": "https://example.com/images/book3.jpg",
+    "title": "Exploring cosmic mysteries"
+  },
+  {
+    "name": "The Art of Calm Living",
+    "price": 420,
+    "category": "Self-Help",
+    "image": "https://example.com/images/book4.jpg",
+    "title": "Mindfulness and stress-free life"
+  },
+  {
+    "name": "Cooking Made Simple",
+    "price": 350,
+    "category": "Cooking",
+    "image": "https://example.com/images/book5.jpg",
+    "title": "Easy recipes for beginners"
+  },
+  {
+    "name": "Node.js in Action",
+    "price": 780,
+    "category": "Programming",
+    "image": "https://example.com/images/book6.jpg",
+    "title": "Learn backend development with Node.js"
+  },
+  {
+    "name": "Historical Legends",
+    "price": 560,
+    "category": "History",
+    "image": "https://example.com/images/book7.jpg",
+    "title": "Great stories from the past"
+  },
+  {
+    "name": "The Creative Mind",
+    "price": 430,
+    "category": "Psychology",
+    "image": "https://example.com/images/book8.jpg",
+    "title": "Unlocking imagination and innovation"
+  }
+]
